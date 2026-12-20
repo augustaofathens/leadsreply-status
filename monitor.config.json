@@ -1,0 +1,29 @@
+{
+  "title": "LeadsReply Status",
+  "owner": "augustaofathens",
+  "sites": [
+    {
+      "id": "production-api",
+      "name": "LeadsReply Production (API + database)",
+      "url": "https://leadsreply.app/api/health",
+      "expectJson": { "ok": true, "env": "production", "d1": true }
+    },
+    {
+      "id": "production-app",
+      "name": "LeadsReply Production (App)",
+      "url": "https://leadsreply.app/",
+      "expectText": "LeadReply"
+    },
+    {
+      "id": "staging-api",
+      "name": "LeadsReply Staging (API + database)",
+      "url": "https://staging.leadsreply.app/api/health",
+      "expectJson": { "ok": true, "env": "staging", "d1": true }
+    }
+  ],
+  "timeoutMs": 15000,
+  "retries": 2,
+  "retryDelayMs": 20000,
+  "degradedMs": 5000,
+  "historyDays": 90
+}

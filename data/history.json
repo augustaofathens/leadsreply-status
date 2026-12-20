@@ -1,0 +1,86 @@
+{
+ "sites": {
+  "production-api": {
+   "status": "up",
+   "since": "2026-12-20T21:21:26.935Z",
+   "downSince": null,
+   "days": {
+    "2026-12-20": {
+     "up": 1,
+     "total": 1
+    }
+   },
+   "incidents": [],
+   "recent": [
+    {
+     "t": "2026-12-20T21:21:26.935Z",
+     "ok": true,
+     "ms": 123
+    }
+   ],
+   "issue": null,
+   "last": {
+    "t": "2026-12-20T21:21:26.935Z",
+    "ok": true,
+    "ms": 123,
+    "code": 200,
+    "reason": ""
+   }
+  },
+  "production-app": {
+   "status": "up",
+   "since": "2026-12-20T21:21:26.935Z",
+   "downSince": null,
+   "days": {
+    "2026-12-20": {
+     "up": 1,
+     "total": 1
+    }
+   },
+   "incidents": [],
+   "recent": [
+    {
+     "t": "2026-12-20T21:21:26.935Z",
+     "ok": true,
+     "ms": 34
+    }
+   ],
+   "issue": null,
+   "last": {
+    "t": "2026-12-20T21:21:26.935Z",
+    "ok": true,
+    "ms": 34,
+    "code": 200,
+    "reason": ""
+   }
+  },
+  "staging-api": {
+   "status": "up",
+   "since": "2026-12-20T21:21:26.935Z",
+   "downSince": null,
+   "days": {
+    "2026-12-20": {
+     "up": 1,
+     "total": 1
+    }
+   },
+   "incidents": [],
+   "recent": [
+    {
+     "t": "2026-12-20T21:21:26.935Z",
+     "ok": true,
+     "ms": 92
+    }
+   ],
+   "issue": null,
+   "last": {
+    "t": "2026-12-20T21:21:26.935Z",
+    "ok": true,
+    "ms": 92,
+    "code": 200,
+    "reason": ""
+   }
+  }
+ },
+ "updated": "2026-12-20T21:21:26.935Z"
+}
