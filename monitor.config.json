@@ -12,7 +12,7 @@
       "id": "production-app",
       "name": "LeadsReply Production (App)",
       "url": "https://leadsreply.app/",
-      "expectText": "LeadReply"
+      "expectText": "LeadsReply"
     },
     {
       "id": "staging-api",

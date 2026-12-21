@@ -4,7 +4,7 @@ Public uptime monitor and status page for LeadsReply, hosted on GitHub (independ
 
 Checks every 5 minutes:
 - https://leadsreply.app/api/health (must return 200 with ok=true, env=production, d1=true)
-- https://leadsreply.app/ (must return 200 and the LeadReply page)
+- https://leadsreply.app/ (must return 200 and the LeadsReply page)
 - https://staging.leadsreply.app/api/health (must return 200 with ok=true, env=staging, d1=true)
 
 A failure is retried twice (20 s apart) before it counts as down.
